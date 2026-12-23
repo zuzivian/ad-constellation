@@ -2,15 +2,19 @@
 /* Validation gate for prototype/data.js — the checklist in data/SCHEMA.md,
    automated. Zero dependencies; not part of the site and not a build step.
 
-     node scripts/check-data.js
+     node scripts/check-data.js                 # checks prototype/data.js
+     node scripts/check-data.js path/to/data.js # checks another copy (logos still
+                                                # resolve against prototype/)
 
-   Exits 1 and lists every failure if any rule is broken. */
+   Exits 1 and lists every failure if any rule is broken.
+   scripts/test-check-data.js proves it fails on deliberately broken copies. */
 
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..', 'prototype');
 const ctx = { window: {} };
 vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(root, 'data.js'), 'utf8'), ctx);
+const dataFile = path.resolve(process.argv[2] || path.join(root, 'data.js'));
+vm.runInContext(fs.readFileSync(dataFile, 'utf8'), ctx, { filename: dataFile });
 const A = ctx.window.AD;
 
 const fail = [];

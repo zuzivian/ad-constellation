@@ -5,6 +5,7 @@ Short and current. The standing brief is `CLAUDE.md`. Decisions with reasons go 
 
 ## Checks
 - `node scripts/check-data.js`: the data validation gate. Run it before any `data.js` change lands.
+- `node scripts/test-check-data.js`: proves the gate exits 1 on deliberately broken copies of `data.js`.
 - `node scripts/test-gloss.js`: regression checks for glossary markup, including escaped text.
 - `node scripts/check-static.js`: source-only guard for third-party requests, local fetches,
   library loading and local assets; it does not replace the browser smoke test.
