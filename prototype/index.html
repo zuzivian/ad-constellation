@@ -227,6 +227,26 @@
     #list .in { padding: calc(18px + var(--adfb-top, 0px)) 16px 90px; }
     #l-close { position: static; margin-top: 14px; }
     #list td { min-width: 9.5em; }   /* scroll the table sideways rather than one word per line */
+    #detail { bottom: 64px; }   /* clear the view switcher and Feedback button below it */
+  }
+  /* phones: list rows stack (name and type, then one labelled line per column), so the
+     table neither scrolls sideways nor clips at the screen edge (docs/07, 2026-12-23) */
+  @media (max-width: 480px) {
+    #list thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    #list table, #list tbody { display: block; }
+    #list tr { display: flex; flex-wrap: wrap; column-gap: 14px; row-gap: 3px; padding: 9px 0;
+      border-bottom: 1px solid #121726; }
+    #list td, #list td:first-child { display: block; min-width: 0; padding: 0; border: 0; }
+    #list td:nth-child(n+3) { flex-basis: 100%; }
+    #list td:nth-child(n+3)::before { margin-right: 8px; font-size: 10.5px; letter-spacing: .13em;
+      text-transform: uppercase; color: var(--dim); opacity: .75; }
+    #list tr:has(> td:nth-child(6)) > td:nth-child(3)::before { content: 'Also works on'; }
+    #list tr:has(> td:nth-child(6)) > td:nth-child(4)::before { content: 'Backed by'; }
+    #list tr:has(> td:nth-child(6)) > td:nth-child(5)::before { content: 'Sells to'; }
+    #list tr:has(> td:nth-child(6)) > td:nth-child(6)::before { content: 'Source'; }
+    #list tr:not(:has(> td:nth-child(6))) > td:nth-child(3)::before { content: 'Invests in'; }
+    #list tr:not(:has(> td:nth-child(6))) > td:nth-child(4)::before { content: 'Buys from'; }
+    #list tr:not(:has(> td:nth-child(6))) > td:nth-child(5)::before { content: 'Source'; }
   }
 </style>
 </head>
