@@ -30,11 +30,18 @@ Total payload is about 1940 KB as of 2026-11-12 (the 3D library is ~1.3 MB of th
 ## Check the data
 
 ```
-node scripts/check-data.js
+node scripts/check-data.js                  # validate prototype/data.js
+node scripts/check-data.js path/to/copy.js  # validate another copy
+node scripts/test-check-data.js             # prove it rejects broken copies
 ```
 
-Zero dependencies. Runs the validation gate in [`data/SCHEMA.md`](data/SCHEMA.md):
-every row and money edge sourced, every key resolves, no orphans or duplicates.
+Zero dependencies (plain Node, no npm). `check-data.js` runs the validation gate in
+[`data/SCHEMA.md`](data/SCHEMA.md): every org row, player row, logo and money edge carries
+an https source, every chokepoint fact carries a `src`, every key and edge endpoint
+resolves to a real node, and there are no orphans or duplicates. It exits 0 when clean
+and exits 1 with one `✗` line per problem. `test-check-data.js` writes deliberately
+broken copies to a temp folder (missing source, missing chokepoint `src`, edge to an
+unknown id, and more) and asserts each one fails. Neither script touches the real data.
 
 ## Data honesty
 
