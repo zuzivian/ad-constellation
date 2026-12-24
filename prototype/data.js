@@ -76,7 +76,7 @@ const ORGS = [
    'Forward-deployed engineer model. MBAs typically go to the Foundry/Gotham business side (business development, deployment strategy).',
    'https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf'],
   ['Shield AI','dtech',['autonomy','uas'],['a16z','pt'],['socom','af'],'San Diego, CA','Late',
-   'Hivemind autonomy stack plus V-BAT airframe. Hardware + software, which makes ops roles unusually meaty. Raised a Series G at a $12.7B valuation (Mar 2026), then agreed to buy counter-drone radar maker Echodyne for up to $5.3B alongside a $1B Series H at $28.8B (announced Nov 2026; not closed, expected early 2027). It would be its fifth and largest acquisition, so post-merger integration is a live problem.',
+   'Hivemind autonomy stack plus V-BAT airframe. Hardware + software, which makes ops roles unusually meaty. Raised a Series G at a $12.7B valuation (Mar 2026), then agreed to buy counter-drone radar maker Echodyne for up to $5.3B, backed by a $2.5B raise: a $1B Series H at a $28.8B post-money valuation, $1B of structured equity from Blackstone funds and $500M of debt (announced Nov 2026; not closed, expected early 2027). It would be its fifth and largest acquisition, so post-merger integration is a live problem.',
    'https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/'],
   ['Applied Intuition','dtech',['autonomy'],['lux','gc','a16z'],['army','diu'],'Mountain View, CA','Late',
    'Crossed over from automotive AV tooling into defense ground autonomy. Strong MBA pipeline already.',
