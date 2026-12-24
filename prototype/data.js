@@ -147,7 +147,7 @@ const ORGS = [
    'Parent of Teal Drones, whose Black Widow quadcopter won the Army\'s Short Range Reconnaissance Tranche 2 in Nov 2024 (objective: 5,880 systems over five years). Also owns FlightWave, maker of the Edge 130 VTOL drone. Teal builds in Utah. Its FANG FPV drone was not picked as a Drone Dominance Gauntlet II finalist, and in Nov 2026 it withdrew its 2026 revenue target after Q3 revenue of $11.8M.',
    'https://ir.redcatholdings.com/news-events/press-releases/detail/160/red-cat-announces-production-selection-for-u-s-army-short-range-reconnaissance-program'],
   ['Neros','dtech',['uas'],['sq'],['army','navy'],'Torrance, CA','Growth',
-   'Cheap FPV strike drones (Archer) built in volume. $75M Series B led by Sequoia (Nov 2025); one of three primary FPV suppliers for the Army\'s Purpose-Built Attritable Systems program, plus a Marine Corps order for Archer Strike drones. Placed first in Close Quarters Battle at the Pentagon\'s Drone Dominance Gauntlet II, and says that brought a 14,000-drone order worth over $100M (Sep 2026). Raised a $250M Series C at a $2.5B valuation (Aug 2026). Moved into a 250,000 sq ft Torrance factory with a stated goal of 1M drones a year by 2028, so the ramp is the operations problem.',
+   'Cheap FPV strike drones (Archer) built in volume. $75M Series B led by Sequoia (Nov 2025); one of three primary FPV suppliers for the Army\'s Purpose-Built Attritable Systems program, plus a Marine Corps order for Archer Strike drones. Placed first in Close Quarters Battle at the Pentagon\'s Drone Dominance Gauntlet II, and says that brought a 14,000-drone order worth over $100M (Sep 2026). Raised a $250M Series C at a $2.5B valuation (Aug 2026). Opened a 250,000 sq ft Torrance factory in 2026 with a stated goal of 1M drones a year by 2028, so the ramp is the operations problem.',
    'https://www.neros.tech/articles/neros-closes-75m-series-b-fundraise-led-by-sequoia-capital'],
   ['Performance Drone Works','dtech',['uas'],['osc'],['army'],'Huntsville, AL','Growth',
    'C100 multi-mission quadcopter, picked with Anduril\'s Ghost X for the Army\'s company-level small UAS requirement (Sep 2024). Opened a 90,000 sq ft drone factory near Redstone Arsenal; OSC offered a conditional loan of up to $820M (Jul 2026).',
@@ -156,7 +156,7 @@ const ORGS = [
    '3D-printed drones plus xCell, a containerised microfactory that prints airframes in the field. $47M Series A led by NEA (Jul 2025). Air Force IDIQ with a $100M ceiling, of which only part is obligated.',
    'https://www.prnewswire.com/news-releases/firestorm-labs-announces-47-million-series-a-funding-to-accelerate-growth-and-innovation-in-defense-technology-302506303.html'],
   ['Auterion','dtech',['uas','autonomy'],[],[],'Arlington, VA','Growth',
-   'Software, not airframes: its OS and Skynode kits turn cheap drones into autonomous ones. A $50M Pentagon contract funds 33,000 strike kits for Ukraine (Jul 2025); with Ukrainian maker SkyFall it began shipping 50,000 Shrike strike drones fitted with its kits (Jul 2026), funded by Germany according to Reuters\' sources. Raised a $150M Series C led by Valor Equity Partners (Dec 2026); press reports put the valuation at about $1.75B, which the company did not state. Engineering sits in Munich and Zurich as well as the US.',
+   'Software, not airframes: its OS and Skynode kits turn cheap drones into autonomous ones. A $50M Pentagon contract funds 33,000 strike kits for Ukraine (Jul 2025); with Ukrainian maker SkyFall it began shipping 50,000 Shrike strike drones fitted with its kits (Jul 2026), funded by Germany according to one unnamed source cited by Reuters. Raised a $150M Series C led by Valor Equity Partners (Dec 2026); press reports put the valuation at about $1.75B, which the company did not state. Engineering sits in Munich and Zurich as well as the US.',
    'https://auterion.com/auterion-secures-contract-to-deliver-33000-skynode-drone-strike-kits-to-ukraine/'],
   ['Allen Control Systems','dtech',['cuas','autonomy'],[],['jiatf'],'Austin, TX','Growth',
    'Bullfrog: an autonomous gun turret that engages Group 1–3 drones. $200M Series B at a $2.2B valuation, led by Smash Capital (Jun 2026). Says it has contracts through JIATF-401 and is building a 191,000 sq ft Austin plant.',
@@ -197,9 +197,10 @@ const ORGS = [
    'https://www.diu.mil/latest/blue-uas-refresh-list-and-framework-platforms-and-capabilities-selected'],
 
   /* ── drone software and counter-drone sensing (added 2026-11-27; see docs/07).
-     Extra evidence for the 13 rows dated 2026-12-24 in CHECKED_ON. The headline
-     fact in ten rows was read on a full page (list in docs/07); the rest were read as
-     search-engine extracts, because the checking session's network blocked the sites.
+     Extra evidence for the 13 rows dated 2026-12-24 in CHECKED_ON. The claims
+     added in this refresh were read on full pages (see docs/07),
+     except Dedrone's at-closing statement and Aloft's LAANC share (search extracts). Three links below would not
+     open for the checker (StockTitan, US News, Federal Register); a second page stood in.
        Shield AI   Series G  https://techcrunch.com/2026/03/26/defense-startup-shield-ai-lands-12-7b-valuation-up-140-after-u-s-air-force-deal/
        Shield AI   Echodyne  https://www.geekwire.com/2026/shield-ai-to-buy-bill-gates-backed-radar-maker-echodyne-in-5-3b-deal-doubling-down-on-seattle-area/
        Skydio      Axon      https://investor.axon.com/2026-11-05-Axon-Invests-1-2-Billion-in-Skydio-to-Build-the-Future-of-Drone-as-First-Responder
@@ -242,7 +243,7 @@ const ORGS = [
    'Middleware, not hardware: its Legion platform connects sensors, drones and counter-drone systems from different vendors into one picture. $45M Series A led by Bessemer (May 2026); a $9.3M Air Force SBIR Phase III (Feb 2026) to link counter-drone systems at selected bases. Making other companies\' kit work together is the product, which makes it a product-manager problem more than a hardware one.',
    'https://www.globenewswire.com/news-release/2026/05/29/3303615/0/en/Picogrid-Raises-45M-Series-A-to-Build-the-Open-Integration-Layer-for-Modern-Defense.html'],
   ['Aloft','dtech',['uas'],[],[],'','Acquired',
-   'Drone airspace software (UTM), formerly Kittyhawk.io. An FAA-approved UAS Service Supplier that says it handles most LAANC flight authorisations in the US. Bought by public-safety software firm Versaterm (Feb 2026) to fold into its DroneSense fleet platform. The Part 108 proposal comes with a companion Part 146, which would have the FAA certify third-party UTM services.',
+   'Drone airspace software (UTM), formerly Kittyhawk.io. An FAA-approved UAS Service Supplier that says it handles most LAANC flight authorisations in the US. Bought by public-safety software firm Versaterm (Feb 2026) to fold into its DroneSense fleet platform. The Part 108 proposal comes with a companion Part 146, which would have the FAA certify drone data services, UTM providers among them.',
    'https://www.versaterm.com/news/versaterm-acquires-aloft-to-unlock-a-new-era-of-drones-for-public-safety/'],
   ['Joby Aviation','dtech',['autonomy'],[],['af'],'Santa Cruz, CA','Public',
    'Electric air taxi. Its AFWERX Agility Prime contract reached a potential $131M (Apr 2023) for up to nine aircraft, and Air Force autonomy funding reached about $37M (Nov 2026). Its own board has posted an Associate, Corporate Strategy role.',
