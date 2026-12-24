@@ -181,7 +181,7 @@ const ORGS = [
        Dedrone  https://job-boards.greenhouse.io/axon/jobs/7724018003
      ── */
   ['Zipline','dtech',['uas','autonomy'],['a16z','sq'],['diu'],'South San Francisco, CA','Late',
-   'Autonomous delivery drones, designed and built at its HQ. Raised $1.5B at a $21.5B valuation (Nov 2026) alongside a Walmart deal for 300 more sites. Its defense tie is a DIU agreement (from 2018) to prototype battlefield medical resupply. Strategic and business operations roles show up on job aggregators; not confirmed on its own board. Part 108, the FAA rule meant to make BVLOS drone flights routine, was proposed in Aug 2025, missed a 7 Dec 2026 deadline set by Congress, and was still not final in mid-Dec 2026.',
+   'Autonomous delivery drones, designed and built at its HQ. Raised $1.5B at a $21.5B valuation (Nov 2026) alongside a Walmart deal for 300 more sites. Its defense tie is a DIU agreement (from 2018) to prototype battlefield medical resupply. Strategic and business operations roles show up on job aggregators; not confirmed on its own board. Part 108, the FAA rule meant to make BVLOS drone flights routine, was proposed in Aug 2025, missed a 7 Dec 2026 deadline set by Congress, and cleared White House review on 22 Dec, but no final rule had been published as of 23 Dec 2026.',
    'https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/'],
   ['Wing','dtech',['uas','autonomy'],[],[],'Palo Alto, CA','Subsidiary',
    'Alphabet\'s drone delivery company. Says it made more than 1M US home deliveries in 2026, and plans up to $125M on a Fort Worth drone factory (Nov 2026). No defense work found. Business operations, strategy and product manager roles show up on job aggregators; not confirmed on wing.com.',
@@ -197,8 +197,9 @@ const ORGS = [
    'https://www.diu.mil/latest/blue-uas-refresh-list-and-framework-platforms-and-capabilities-selected'],
 
   /* ── drone software and counter-drone sensing (added 2026-11-27; see docs/07).
-     Extra evidence for the 13 rows dated 2026-12-24 in CHECKED_ON. Read as search-engine
-     extracts, not full pages: the checking session's network blocked the sites.
+     Extra evidence for the 13 rows dated 2026-12-24 in CHECKED_ON. The headline
+     fact in ten rows was read on a full page (list in docs/07); the rest were read as
+     search-engine extracts, because the checking session's network blocked the sites.
        Shield AI   Series G  https://techcrunch.com/2026/03/26/defense-startup-shield-ai-lands-12-7b-valuation-up-140-after-u-s-air-force-deal/
        Shield AI   Echodyne  https://www.geekwire.com/2026/shield-ai-to-buy-bill-gates-backed-radar-maker-echodyne-in-5-3b-deal-doubling-down-on-seattle-area/
        Skydio      Axon      https://investor.axon.com/2026-11-05-Axon-Invests-1-2-Billion-in-Skydio-to-Build-the-Future-of-Drone-as-First-Responder
@@ -222,7 +223,7 @@ const ORGS = [
        Archer      Boeing    https://www.ainonline.com/aviation-news/futureflight/2026-12-03/archer-closes-wisk-deal-making-boeing-top-shareholder
        Part 108    NPRM      https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations
        Part 108    deadline  https://dronexl.co/2026/12/07/faa-misses-part-108-deadline-white-house-review-150-days/
-       Part 108    status    https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/
+       Part 108    status    https://droneauthority.org/laws/part-108
        Echodyne    customers https://insideunmannedsystems.com/shield-to-acquire-echodyne-in-5-3-billion-deal-adding-radar-and-counter-uas-business/
        Hidden Level OTA      https://insidedefense.com/insider/dod-awards-hidden-level-100m-scale-counter-drone-passive-sensing-technology
        Hidden Level Series C https://www.washingtontechnology.com/companies/2025/02/hidden-level-closes-65m-series-c-round/402699/
@@ -239,7 +240,7 @@ const ORGS = [
    'https://www.hiddenlevel.com/press/department-of-war-awards-hidden-level-100-million-ota-to-scale-passive-sensing-technology'],
   ['Picogrid','dtech',['cuas','c2'],[],['af'],'El Segundo, CA','Growth',
    'Middleware, not hardware: its Legion platform connects sensors, drones and counter-drone systems from different vendors into one picture. $45M Series A led by Bessemer (May 2026); a $9.3M Air Force SBIR Phase III (Feb 2026) to link counter-drone systems at selected bases. Making other companies\' kit work together is the product, which makes it a product-manager problem more than a hardware one.',
-   'https://picogrid.com/newsroom/picogrid-raises-usd45m-series-a-to-build-the-open-integration-layer-for-modern-defense'],
+   'https://www.globenewswire.com/news-release/2026/05/29/3303615/0/en/Picogrid-Raises-45M-Series-A-to-Build-the-Open-Integration-Layer-for-Modern-Defense.html'],
   ['Aloft','dtech',['uas'],[],[],'','Acquired',
    'Drone airspace software (UTM), formerly Kittyhawk.io. An FAA-approved UAS Service Supplier that says it handles most LAANC flight authorisations in the US. Bought by public-safety software firm Versaterm (Feb 2026) to fold into its DroneSense fleet platform. The Part 108 proposal comes with a companion Part 146, which would have the FAA certify third-party UTM services.',
    'https://www.versaterm.com/news/versaterm-acquires-aloft-to-unlock-a-new-era-of-drones-for-public-safety/'],
