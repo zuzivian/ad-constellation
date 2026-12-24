@@ -76,7 +76,7 @@ const ORGS = [
    'Forward-deployed engineer model. MBAs typically go to the Foundry/Gotham business side (business development, deployment strategy).',
    'https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf'],
   ['Shield AI','dtech',['autonomy','uas'],['a16z','pt'],['socom','af'],'San Diego, CA','Late',
-   'Hivemind autonomy stack plus V-BAT airframe. Hardware + software, which makes ops roles unusually meaty. Raised a Series G at a $12.7B valuation (Mar 2026), then agreed to buy counter-drone radar maker Echodyne for up to $5.3B alongside a $1B Series H at $28.8B (Nov 2026; expected to close early 2027). Echodyne is its fifth and largest acquisition, so post-merger integration is a live problem.',
+   'Hivemind autonomy stack plus V-BAT airframe. Hardware + software, which makes ops roles unusually meaty. Raised a Series G at a $12.7B valuation (Mar 2026), then agreed to buy counter-drone radar maker Echodyne for up to $5.3B alongside a $1B Series H at $28.8B (announced Nov 2026; not closed, expected early 2027). It would be its fifth and largest acquisition, so post-merger integration is a live problem.',
    'https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/'],
   ['Applied Intuition','dtech',['autonomy'],['lux','gc','a16z'],['army','diu'],'Mountain View, CA','Late',
    'Crossed over from automotive AV tooling into defense ground autonomy. Strong MBA pipeline already.',
@@ -97,7 +97,7 @@ const ORGS = [
    'Autonomous surface vessels. Riding the mass-attritable-hull thesis hard.',
    'https://www.govconwire.com/articles/saronic-1-75b-series-d-maritime-autonomy'],
   ['Skydio','dtech',['autonomy','cuas','uas'],['a16z'],['army','diu','af'],'San Mateo, CA','Late',
-   'Largest US drone maker; pivoted from consumer to defense and public safety. Supply chain is its exposure: China\'s 2024 sanctions cut off its sole battery supplier. Its own board has posted a Senior Business Operations Manager role on sourcing and product cost — the supply-chain problem as an MBA job. Axon agreed to invest about $1.2B more at a $5.2B pre-money valuation, taking its stake to 37% and becoming Skydio\'s exclusive US and Canadian public-safety distributor (Nov 2026; closing Q4 2026 to Q1 2027).',
+   'Largest US drone maker; pivoted from consumer to defense and public safety. Supply chain is its exposure: China\'s 2024 sanctions cut off its sole battery supplier. Its own board has posted a Senior Business Operations Manager role on sourcing and product cost — the supply-chain problem as an MBA job. Axon agreed in Nov 2026 to invest about $1.2B more at a $5.2B pre-money valuation, which would take its stake to about 37%, and to become Skydio\'s exclusive US and Canadian public-safety distributor. The first tranche has closed; Axon expects the rest by Q1 2027.',
    'https://www.skydio.com/blog/skydio-series-f'],
   ['Hadrian','dtech',['mfg'],['a16z','lux','fp'],['navy','army'],'Torrance, CA','Late',
    'Automated precision machining factories — attacking the supply-base bottleneck, not the platform. Now moving into castings and forgings itself under a Navy-backed factory plan.',
@@ -141,13 +141,13 @@ const ORGS = [
 
   /* ── drones and counter-drone (added 2026-11-11; see docs/07) ── */
   ['AeroVironment','dtech',['uas','cuas'],[],['army'],'Arlington, VA','Public',
-   'Makes Switchblade loitering munitions for the Army. Bought BlueHalo in an all-stock deal valued at about $4.1B (closed May 2025), adding a space, cyber and directed-energy segment. Since then: a $186M Army delivery order for next-generation Switchblade (Feb 2026) and Switchblade 400 picked for the Army\'s LASSO loitering-munition program (May 2026). A listed incumbent, not a startup.',
+   'Makes Switchblade loitering munitions for the Army. Bought BlueHalo in an all-stock deal valued at about $4.1B (closed May 2025), adding a space, cyber and directed-energy segment. Since then: a $186M Army delivery order for next-generation Switchblade (Feb 2026) and a prototype agreement for Switchblade 400 under the Army\'s LASSO loitering-munition program (May 2026). A listed incumbent, not a startup.',
    'https://www.avinc.com/2025/05/01/aerovironment-and-bluehalo-complete-transaction-creating-a-global-defense-technology/'],
-  ['Red Cat','dtech',['uas'],[],['army','af'],'San Juan, PR','Public',
+  ['Red Cat','dtech',['uas'],[],['army','af'],'South Salt Lake, UT','Public',
    'Parent of Teal Drones, whose Black Widow quadcopter won the Army\'s Short Range Reconnaissance Tranche 2 in Nov 2024 (objective: 5,880 systems over five years). Also owns FlightWave, maker of the Edge 130 VTOL drone. Teal builds in Utah. Its FANG FPV drone was not picked as a Drone Dominance Gauntlet II finalist, and in Nov 2026 it withdrew its 2026 revenue target after Q3 revenue of $11.8M.',
    'https://ir.redcatholdings.com/news-events/press-releases/detail/160/red-cat-announces-production-selection-for-u-s-army-short-range-reconnaissance-program'],
   ['Neros','dtech',['uas'],['sq'],['army','navy'],'Torrance, CA','Growth',
-   'Cheap FPV strike drones (Archer) built in volume. $75M Series B led by Sequoia (Nov 2025); one of three primary FPV suppliers for the Army\'s Purpose-Built Attritable Systems program, plus a Marine Corps order for Archer Strike drones. Placed first in Close Quarters Battle at the Pentagon\'s Drone Dominance Gauntlet II and announced a 14,000-drone order worth over $100M (Sep 2026). Moving into a 250,000 sq ft Torrance factory. Its own board has posted a Program Manager role for government programs, the usual non-engineering way in.',
+   'Cheap FPV strike drones (Archer) built in volume. $75M Series B led by Sequoia (Nov 2025); one of three primary FPV suppliers for the Army\'s Purpose-Built Attritable Systems program, plus a Marine Corps order for Archer Strike drones. Placed first in Close Quarters Battle at the Pentagon\'s Drone Dominance Gauntlet II, and says that brought a 14,000-drone order worth over $100M (Sep 2026). Raised a $250M Series C at a $2.5B valuation (Aug 2026). Moved into a 250,000 sq ft Torrance factory with a stated goal of 1M drones a year by 2028, so the ramp is the operations problem.',
    'https://www.neros.tech/articles/neros-closes-75m-series-b-fundraise-led-by-sequoia-capital'],
   ['Performance Drone Works','dtech',['uas'],['osc'],['army'],'Huntsville, AL','Growth',
    'C100 multi-mission quadcopter, picked with Anduril\'s Ghost X for the Army\'s company-level small UAS requirement (Sep 2024). Opened a 90,000 sq ft drone factory near Redstone Arsenal; OSC offered a conditional loan of up to $820M (Jul 2026).',
@@ -156,7 +156,7 @@ const ORGS = [
    '3D-printed drones plus xCell, a containerised microfactory that prints airframes in the field. $47M Series A led by NEA (Jul 2025). Air Force IDIQ with a $100M ceiling, of which only part is obligated.',
    'https://www.prnewswire.com/news-releases/firestorm-labs-announces-47-million-series-a-funding-to-accelerate-growth-and-innovation-in-defense-technology-302506303.html'],
   ['Auterion','dtech',['uas','autonomy'],[],[],'Arlington, VA','Growth',
-   'Software, not airframes: its OS and Skynode kits turn cheap drones into autonomous ones. A $50M Pentagon contract funds 33,000 strike kits for Ukraine (Jul 2025); with Ukrainian maker SkyFall it began shipping 50,000 Shrike strike drones fitted with its kits (Jul 2026), paid for by an unnamed NATO nation. Reported in Feb 2026 to be weighing a ~$200M raise at a $1.2B+ valuation; no close announced. Engineering sits in Munich and Zurich as well as the US.',
+   'Software, not airframes: its OS and Skynode kits turn cheap drones into autonomous ones. A $50M Pentagon contract funds 33,000 strike kits for Ukraine (Jul 2025); with Ukrainian maker SkyFall it began shipping 50,000 Shrike strike drones fitted with its kits (Jul 2026), funded by Germany according to Reuters\' sources. Raised a $150M Series C led by Valor Equity Partners (Dec 2026); press reports put the valuation at about $1.75B, which the company did not state. Engineering sits in Munich and Zurich as well as the US.',
    'https://auterion.com/auterion-secures-contract-to-deliver-33000-skynode-drone-strike-kits-to-ukraine/'],
   ['Allen Control Systems','dtech',['cuas','autonomy'],[],['jiatf'],'Austin, TX','Growth',
    'Bullfrog: an autonomous gun turret that engages Group 1–3 drones. $200M Series B at a $2.2B valuation, led by Smash Capital (Jun 2026). Says it has contracts through JIATF-401 and is building a 191,000 sq ft Austin plant.',
@@ -168,7 +168,7 @@ const ORGS = [
    'Not-for-profit R&D contractor. Holds the Army\'s $426M E-LIDS counter-drone contract (2020), and the first foreign sale of the Army\'s fixed-site LIDS system went to Qatar with SRC kit. Won a $500M-ceiling JIATF-401 "Domestic Shield" IDIQ in Oct 2026, starting with Gryphon radars. An unusual employer: no equity, no exit.',
    'https://www.srcinc.com/news-and-events/press/2020/20201204-us-army-awards-src-idiq-contract-for-counter-uas-technology.html'],
   ['Dedrone','dtech',['cuas'],[],['diu','af'],'Sterling, VA','Acquired',
-   'Airspace security: detects unauthorised drones over airports, stadiums, prisons and bases. Bought by Axon (body cameras, Tasers) in Oct 2024 and still runs as its own entity. The closest node on this map to civil aviation safety. Military sales are small and old: DIUx bought its sensors for base experiments (2018) and F.E. Warren AFB renewed its licence (2019). Axon says DHS chose the Dedrone platform under an IDIQ for critical-infrastructure protection (Oct 2026). Axon\'s board lists Product Operations roles inside Dedrone.',
+   'Airspace security: detects unauthorised drones over airports, stadiums, prisons and bases. Bought by Axon (body cameras, Tasers) in Oct 2024 and said then it would keep running as its own entity. The closest node on this map to civil aviation safety. Military sales are small and old: DIUx bought its sensors for base experiments (2018) and F.E. Warren AFB renewed its licence (2019). Dedrone Defense is one of 12 companies on DHS\'s counter-drone IDIQ, a shared ceiling of about $1.5B rather than money it has won (orders open since Aug 2026). Axon\'s board lists Product Operations roles inside Dedrone.',
    'https://www.axon.com/blog/axon-completes-acquisition-of-dedrone'],
 
   /* ── UAS, eVTOL and remote sensing (added 2026-11-12; see docs/07).
@@ -178,11 +178,10 @@ const ORGS = [
        Archer   https://job-boards.greenhouse.io/archer56/jobs/7921071003
        Planet   https://job-boards.greenhouse.io/planetlabs/jobs/6321266
        Skydio   https://www.skydio.com/jobs/17b9ecf9-7a47-4811-b035-e1b9a54966aa
-       Neros    https://job-boards.greenhouse.io/nerostechnologies/jobs/4856664007
        Dedrone  https://job-boards.greenhouse.io/axon/jobs/7724018003
      ── */
   ['Zipline','dtech',['uas','autonomy'],['a16z','sq'],['diu'],'South San Francisco, CA','Late',
-   'Autonomous delivery drones, designed and built at its HQ. Raised $1.5B at a $21.5B valuation (Nov 2026) alongside a Walmart deal for 300 more sites. Its defense tie is a DIU agreement (from 2018) to prototype battlefield medical resupply. Strategic and business operations roles show up on job aggregators; not confirmed on its own board. Part 108, the FAA rule meant to make BVLOS drone flights routine, was proposed in Aug 2025 and was still not final on 27 Nov 2026.',
+   'Autonomous delivery drones, designed and built at its HQ. Raised $1.5B at a $21.5B valuation (Nov 2026) alongside a Walmart deal for 300 more sites. Its defense tie is a DIU agreement (from 2018) to prototype battlefield medical resupply. Strategic and business operations roles show up on job aggregators; not confirmed on its own board. Part 108, the FAA rule meant to make BVLOS drone flights routine, was proposed in Aug 2025, missed a 7 Dec 2026 deadline set by Congress, and was still not final in mid-Dec 2026.',
    'https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/'],
   ['Wing','dtech',['uas','autonomy'],[],[],'Palo Alto, CA','Subsidiary',
    'Alphabet\'s drone delivery company. Says it made more than 1M US home deliveries in 2026, and plans up to $125M on a Fort Worth drone factory (Nov 2026). No defense work found. Business operations, strategy and product manager roles show up on job aggregators; not confirmed on wing.com.',
@@ -198,45 +197,57 @@ const ORGS = [
    'https://www.diu.mil/latest/blue-uas-refresh-list-and-framework-platforms-and-capabilities-selected'],
 
   /* ── drone software and counter-drone sensing (added 2026-11-27; see docs/07).
-     Extra evidence for claims in rows changed on 2026-11-27, all read that day:
+     Extra evidence for the 13 rows dated 2026-12-24 in CHECKED_ON. Read as search-engine
+     extracts, not full pages: the checking session's network blocked the sites.
        Shield AI   Series G  https://techcrunch.com/2026/03/26/defense-startup-shield-ai-lands-12-7b-valuation-up-140-after-u-s-air-force-deal/
+       Shield AI   Echodyne  https://www.geekwire.com/2026/shield-ai-to-buy-bill-gates-backed-radar-maker-echodyne-in-5-3b-deal-doubling-down-on-seattle-area/
        Skydio      Axon      https://investor.axon.com/2026-11-05-Axon-Invests-1-2-Billion-in-Skydio-to-Build-the-Future-of-Drone-as-First-Responder
+       Skydio      tranche   https://www.sec.gov/Archives/edgar/data/1069183/000162828026071150/axon-20261105.htm
        AeroVironment $186M   https://www.avinc.com/2026/02/26/av-receives-186-million-u-s-army-delivery-order-for-next-generation-switchblade-systems/
-       AeroVironment LASSO   https://www.avinc.com/2026/05/04/u-s-army-selects-avs-switchblade-400-for-lasso-program/
-       Red Cat     Q3 2026   https://www.globenewswire.com/news-release/2026/11/16/3404120/0/en/red-cat-reports-q3-2026-revenue-growth-of-22-y-y-ytd-q3-2026-revenue-growth-of-227-y-y-announced-public-purchase-to-acquire-steyr-motors-ag-and-advancement-to-dow-swarm-forge-cruci.html
-       Red Cat     guidance  https://www.fool.com/earnings/call-transcripts/2026/11/19/red-cat-holdings-rcat-q3-2026-earnings-call-transcript/
-       Neros       Gauntlet  https://www.neros.tech/articles/neros-awarded-100-million-order-through-drone-dominance-gauntlet-ii
-       Neros       ranking   https://defensescoop.com/2026/09/18/drone-dominance-program-gauntlet-2-results/
-       Auterion    SkyFall   https://auterion.com/auterion-and-skyfall-to-ship-50000-shrike-strike-drones-to-ukraines-front-lines/
-       Auterion    raise     https://resiliencemedia.co/auterion-the-drone-software-startup-plans-to-raise-200m-at-a-1-2b-valuation/
-       Dedrone     DHS       https://investor.axon.com/2026-10-15-Axon-Reports-Significant-Momentum-Across-Federal-Sector-as-U-S-Government-Fiscal-Year-Closes
-       Archer      HSR       https://investors.archer.com/news/news-details/2026/Archer-Announces-Expiration-of-Hart-Scott-Rodino-Waiting-Period-for-its-Acquisition-of-Boeings-Wisk-Aero-Insitu-and-SkyGrid-Subsidiaries/default.aspx
+       AeroVironment LASSO   https://defensescoop.com/2026/05/04/army-award-aerovironment-switchblade-400-drone-lasso-program/
+       Red Cat     Q3 2026   https://www.stocktitan.net/sec-filings/RCAT/8-k-red-cat-holdings-inc-reports-material-event-fcce03110966.html
+       Red Cat     FANG      https://dronexl.co/2026/11/18/red-cat-withdraws-2026-revenue-target-gauntlet-ii/
+       Red Cat     HQ        https://ir.redcatholdings.com/sec-filings/all-sec-filings/content/0001628280-26-019861/rcat-20251231.htm
+       Neros       order     https://www.neros.tech/articles/neros-awarded-100-million-order-through-drone-dominance-gauntlet-ii
+       Neros       ranking   https://defensewarroom.com/2026/10/22/drone-dominance-program-gauntlet-ii-results/
+       Neros       Series C  https://www.neros.tech/articles/neros-raises-250m-series-c-at-2-5b-valuation-to-scale-autonomous-and-interceptor-drone-programs
+       Neros       factory   https://www.tectonicdefense.com/neros-plans-production-scale-and-new-products-after-250m-raise/
+       Auterion    SkyFall   https://breakingdefense.com/2026/07/auterion-ukrainian-drone-maker-skyfall-to-supply-50000-fpvs/
+       Auterion    Germany   https://www.usnews.com/news/world/articles/2026-07-12/germany-funds-50-000-strike-drones-for-ukraine-source-says
+       Auterion    Series C  https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/
+       Auterion    valuation https://www.bloomberg.com/news/articles/2026-12-10/valor-equity-backs-drone-startup-auterion-at-1-8-billion-value
+       Dedrone     DHS       https://insideunmannedsystems.com/dhs-awards-1-5-billion-counter-uas-contract-to-12-companies/
+       Dedrone     entity    https://www.securitysales.com/news/axon-completes-acquisition-of-dedrone/162133/
+       Archer      closing   https://investors.archer.com/news/news-details/2026/Archer-Closes-Acquisition-of-Boeings-Wisk-Insitu-and-SkyGrid-Adding-Significant-Revenue-Generating-Operations-to-Its-Business/default.aspx
+       Archer      Boeing    https://www.ainonline.com/aviation-news/futureflight/2026-12-03/archer-closes-wisk-deal-making-boeing-top-shareholder
        Part 108    NPRM      https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations
-       Part 108    reopened  https://www.federalregister.gov/documents/2026/01/28/2026-01644/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-reopening-of-comment
-       Hidden Level Series C https://www.hiddenlevel.com/press/hidden-level-secures-100m-to-advance-national-security
+       Part 108    deadline  https://dronexl.co/2026/12/07/faa-misses-part-108-deadline-white-house-review-150-days/
+       Part 108    status    https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/
+       Echodyne    customers https://insideunmannedsystems.com/shield-to-acquire-echodyne-in-5-3-billion-deal-adding-radar-and-counter-uas-business/
+       Hidden Level OTA      https://insidedefense.com/insider/dod-awards-hidden-level-100m-scale-counter-drone-passive-sensing-technology
+       Hidden Level Series C https://www.washingtontechnology.com/companies/2025/02/hidden-level-closes-65m-series-c-round/402699/
+       Picogrid    Series A  https://thenextweb.com/news/picogrid-45m-series-a-defense-integration
        Picogrid    AF award  https://breakingdefense.com/2026/02/picogrid-wins-9m-air-force-contract-for-counter-drone-software-written-by-ai/
-       DroneDeploy closing   https://www.sec.gov/Archives/edgar/data/1611052/000119312526386428/d59216d8k.htm
+       Aloft       purchase  https://dronelife.com/2026/02/19/versaterm-acquires-aloft-to-expand-drone-capabilities-for-public-safety/
+       Aloft       old name  https://www.businesswire.com/news/home/20210602005353/en/Kittyhawk.io-Is-Now-Known-As-Aloft
      ── */
   ['Echodyne','dtech',['cuas'],[],['jiatf'],'Kirkland, WA','Late',
-   'Software-defined radar that detects and tracks drones. Its radars sit inside hundreds of counter-drone and security systems in more than 40 countries, and it holds a $250M-ceiling JIATF-401 counter-UAS IDIQ. Shield AI agreed to buy it for up to $5.3B (Nov 2026; expected to close early 2027). Sells to civilian buyers as well as the military, which is rare on this map.',
+   'Software-defined radar that detects and tracks drones. Its radars sit inside hundreds of counter-drone and security systems in more than 40 countries, and it holds a $250M-ceiling JIATF-401 counter-UAS IDIQ (Sep 2026). Shield AI agreed to buy it for up to $5.3B (announced Nov 2026; not closed, expected early 2027). Sells to commercial buyers as well as the military.',
    'https://www.echodyne.com/newsroom/shield-to-acquire-echodyne'],
   ['Hidden Level','dtech',['cuas'],[],[],'Syracuse, NY','Growth',
-   'Passive RF sensing: detects drones, including radio-silent ones, without transmitting anything, and sells hardware plus an Airspace Monitoring Service. Won a $100M Pentagon OTA (Jul 2026) to field sensors at bases, test ranges and the border, after a $65M Series C (Feb 2025). Designs and builds in Syracuse. A service model, so the P&L looks more like a subscription business than most counter-drone firms.',
+   'Passive RF sensing: detects drones, including radio-silent ones, without transmitting anything, and sells hardware plus a managed Airspace Monitoring Service. Won a $100M Pentagon OTA (Jul 2026) to field sensors at bases, test ranges and the border, after a $65M Series C (Feb 2025). Designs and builds in Syracuse, so there is a recurring-service business to run beside a factory.',
    'https://www.hiddenlevel.com/press/department-of-war-awards-hidden-level-100-million-ota-to-scale-passive-sensing-technology'],
   ['Picogrid','dtech',['cuas','c2'],[],['af'],'El Segundo, CA','Growth',
-   'Middleware, not hardware: its Legion platform connects sensors, drones and counter-drone systems from different vendors into one picture. $45M Series A led by Bessemer (Jun 2026); a $9.3M Air Force SBIR Phase III (Feb 2026) to link counter-drone systems at selected bases. Making other companies\' kit work together is the product, which makes it a product-manager problem more than a hardware one.',
+   'Middleware, not hardware: its Legion platform connects sensors, drones and counter-drone systems from different vendors into one picture. $45M Series A led by Bessemer (May 2026); a $9.3M Air Force SBIR Phase III (Feb 2026) to link counter-drone systems at selected bases. Making other companies\' kit work together is the product, which makes it a product-manager problem more than a hardware one.',
    'https://picogrid.com/newsroom/picogrid-raises-usd45m-series-a-to-build-the-open-integration-layer-for-modern-defense'],
-  ['DroneDeploy','dtech',['uas'],[],[],'','Acquired',
-   'Drone-data software: turns drone and ground imagery into maps and 3D records of jobsites. Procore, the construction software company, bought it for $845M in cash; the deal closed Sep 2026. No defense work found. The clearest exit on this map for drone software sold to a buyer that is not a drone company.',
-   'https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite'],
   ['Aloft','dtech',['uas'],[],[],'','Acquired',
-   'Drone airspace software (UTM), formerly Kittyhawk.io. An FAA-approved UAS Service Supplier whose platform handles most LAANC flight authorisations in the US. Bought by public-safety software firm Versaterm (Feb 2026) to fold into its DroneSense fleet platform. Part 108, if finalised as proposed, would also set rules for third-party UTM services like this.',
-   'https://uasweekly.com/2026/02/19/versaterm-acquires-aloft-to-advance-drone-integration-for-public-safety/'],
+   'Drone airspace software (UTM), formerly Kittyhawk.io. An FAA-approved UAS Service Supplier that says it handles most LAANC flight authorisations in the US. Bought by public-safety software firm Versaterm (Feb 2026) to fold into its DroneSense fleet platform. The Part 108 proposal comes with a companion Part 146, which would have the FAA certify third-party UTM services.',
+   'https://www.versaterm.com/news/versaterm-acquires-aloft-to-unlock-a-new-era-of-drones-for-public-safety/'],
   ['Joby Aviation','dtech',['autonomy'],[],['af'],'Santa Cruz, CA','Public',
    'Electric air taxi. Its AFWERX Agility Prime contract reached a potential $131M (Apr 2023) for up to nine aircraft, and Air Force autonomy funding reached about $37M (Nov 2026). Its own board has posted an Associate, Corporate Strategy role.',
    'https://www.jobyaviation.com/news/joby-expands-autonomous-flight-contracts-with-us-air-force-to-nearly-37-million-following-record-coast-to-coast-tour'],
   ['Archer Aviation','dtech',['autonomy'],[],['af'],'San Jose, CA','Public',
-   'Electric air taxi turning toward defense. Air Force contracts worth up to $142M (Jul 2023); with Anduril it unveiled Thunder, an autonomous hybrid VTOL for defense (Jul 2026). Agreed in Aug 2026 to buy Boeing\'s Wisk, Insitu and SkyGrid; the antitrust waiting period expired in Sep 2026, and no closing had been announced by 27 Nov 2026. Its own board has posted a Corporate Development Director (M&A) role.',
+   'Electric air taxi turning toward defense. Air Force contracts worth up to $142M (Jul 2023); with Anduril it unveiled Thunder, an autonomous hybrid VTOL for defense (Jul 2026). Closed its all-stock purchase of Boeing\'s Wisk, Insitu and SkyGrid on 1 Dec 2026, which made Boeing its largest shareholder and brought in Insitu\'s existing military drone business. Its own board has posted a Corporate Development Director (M&A) role.',
    'https://investors.archer.com/news/news-details/2026/Anduril-and-Archer-Unveil-Jointly-Developed-Autonomous-VTOL-Platform-For-Commercial-and-Defense-Applications/default.aspx'],
   ['Beta Technologies','dtech',[],[],['af','army'],'South Burlington, VT','Public',
    'Electric aircraft (ALIA) and electric propulsion. Got the Air Force\'s first airworthiness approval for a crewed electric aircraft (2021); IPO on the NYSE raised over $1B (Nov 2025). Fits no cluster here: it is an aircraft, not an autonomy or drone play. A business development role selling its propulsion to other makers was seen on an aggregator; none confirmed on its own board.',
@@ -517,7 +528,7 @@ const EDGE_SRC = {
   'Planet Labs>nasa': 'https://www.businesswire.com/news/home/20240909654906/en/Planet-Selected-for-NASA-Commercial-SmallSat-Data-Acquisition-CSDA-Contract-to-Continue-Providing-Earth-Observation-Data',
   'Planet Labs>navy': 'https://www.businesswire.com/news/home/20240305304407/en/Planet-Awarded-Contract-for-Vessel-Detection-and-Monitoring-by-Naval-Information-Warfare-Center-NIWC-Pacific',
   'Planet Labs>diu': 'https://defensescoop.com/2025/05/12/diu-hybrid-space-architecture-hsa-pilot-vendors/',
-  // drone software and counter-drone sensing, checked 2026-11-27
+  // drone software and counter-drone sensing, checked 2026-12-24
   'Echodyne>jiatf': 'https://www.echodyne.com/newsroom/echodyne-awarded-250-million-jiatf-401-counter-uas-contract',
   'Picogrid>af': 'https://breakingdefense.com/2026/02/picogrid-wins-9m-air-force-contract-for-counter-drone-software-written-by-ai/',
 };
@@ -529,8 +540,8 @@ const CHECKED_ON = Object.fromEntries(['AeroVironment', 'Red Cat', 'Neros', 'Per
 ['Zipline', 'Wing', 'Matternet', 'BRINC', 'Freefly Systems', 'Joby Aviation', 'Archer Aviation',
   'Beta Technologies', 'Planet Labs'].forEach(n => { CHECKED_ON[n] = '2026-11-12'; });
 ['Shield AI', 'Skydio', 'AeroVironment', 'Red Cat', 'Neros', 'Auterion', 'Dedrone', 'Archer Aviation',
-  'Zipline', 'Echodyne', 'Hidden Level', 'Picogrid', 'DroneDeploy', 'Aloft']
-  .forEach(n => { CHECKED_ON[n] = '2026-11-27'; });
+  'Zipline', 'Echodyne', 'Hidden Level', 'Picogrid', 'Aloft']
+  .forEach(n => { CHECKED_ON[n] = '2026-12-24'; });
 
 /* ─── US-PERSON HIRING SIGNAL ──────────────────────────────────────────
    A FACT, not a score: only what an employer's OWN job posting says, with
